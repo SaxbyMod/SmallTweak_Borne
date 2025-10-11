@@ -46,4 +46,9 @@
 			<Private>false</Private>
 		</Reference>
 	</ItemGroup>
+
+
+	<ItemGroup>
+	  <Folder Include="Configuration\" />
+	</ItemGroup>
 </Project>

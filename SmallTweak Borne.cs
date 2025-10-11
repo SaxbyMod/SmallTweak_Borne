@@ -1,9 +1,9 @@
 using BepInEx;
 using BepInEx.Logging;
-using SmallTweak_Hydra.PATCHES;
+using SmallTweak_Borne.PATCHES;
 using HarmonyLib;
 
-namespace SmallTweak_Hydra
+namespace SmallTweak_Borne
 {
     [BepInPlugin(PluginGuid, PluginName, PluginVersion)]
     [BepInDependency("cyantist.inscryption.api")]

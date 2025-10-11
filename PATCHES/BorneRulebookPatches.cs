@@ -2,9 +2,8 @@
 using HarmonyLib;
 using InscryptionAPI.Card;
 using System.Linq;
-using System.Collections.Generic;
 
-namespace SmallTweak_Hydra.PATCHES
+namespace SmallTweak_Borne.PATCHES
 {
     // Patch adapted from GrimoraMod style: replace HydraEgg rulebook description.
     [HarmonyPatch(typeof(RuleBookInfo))]
