@@ -2,6 +2,7 @@ using BepInEx;
 using BepInEx.Logging;
 using SmallTweak_Borne.PATCHES;
 using HarmonyLib;
+using SmallTweak_Hydra.Configuration;
 
 namespace SmallTweak_Borne
 {
@@ -14,7 +15,7 @@ namespace SmallTweak_Borne
         // These are variables that exist everywhere in the entire class.
         public const string PluginGuid = "creator.SmallTweak.Borne";
         public const string PluginName = "Smalltweak Borne";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.1.0";
         public const string PluginPrefix = "Smalltweak_Borne";
 
         // Define a Manual Log Source
@@ -25,6 +26,8 @@ namespace SmallTweak_Borne
 
         public void Awake()
         {
+            InitConfig.Config = Config;
+            InitConfig.Init();
             harmony.PatchAll(typeof(PlayablePatches));
             harmony.PatchAll(typeof(BorneRulebookPatches));
             Logger.LogMessage($"{PluginGuid}: Loaded Mod: {PluginName} - {PluginVersion}");
